@@ -1,4 +1,4 @@
 - [Home](https://github.com/RossM/RimworldMods/wiki/Home)
 - [Xyl's Xenotypes](https://github.com/RossM/RimworldMods/wiki/XylXenos)
-  - [Currently unused genes](https://github.com/RossM/RimworldMods/wiki/XylXenos-Unused-Genes)
-  - [Mod compatibility](https://github.com/RossM/RimworldMods/wiki/XylXenos-Compatibility)
+  - [Xenotypes and genes](https://github.com/RossM/RimworldMods/wiki/XenotypesAndGenes)
+  - [Compatibility](https://github.com/RossM/RimworldMods/wiki/Compatibility)
