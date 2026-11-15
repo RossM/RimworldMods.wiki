@@ -2,20 +2,26 @@
 
 ### Xenotypes
 
-| Icon | Xenotype |
-| --- | --- |
-| <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylBossaps.png" alt="Bossaps icon" width="48" height="48" align="absmiddle"> | [Bossaps](#bossaps) |
-| <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylChyrr.png" alt="Chyrr icon" width="48" height="48" align="absmiddle"> | [Chyrr](#chyrr) |
-| <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylDvergr.png" alt="Dvergr icon" width="48" height="48" align="absmiddle"> | [Dvergr](#dvergr) |
-| <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylNixie.png" alt="Nixie icon" width="48" height="48" align="absmiddle"> | [Nixie](#nixie) |
-| <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylTitan.png" alt="Titan icon" width="48" height="48" align="absmiddle"> | [Titan](#titan) |
-| <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylTrog.png" alt="Trog icon" width="48" height="48" align="absmiddle"> | [Trog](#trog) |
-| <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylWarcat.png" alt="Warcat icon" width="48" height="48" align="absmiddle"> | [Warcat](#warcat) |
-| <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylZeegee.png" alt="Zeegee icon" width="48" height="48" align="absmiddle"> | [Zeegee](#zeegee) |
-| <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylOmegabeaver.png" alt="Omegabeaver icon" width="48" height="48" align="absmiddle"> | [Omegabeaver](#omegabeaver) |
-| <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylScaleborn.png" alt="Scaleborn icon" width="48" height="48" align="absmiddle"> | [Scaleborn](#scaleborn) |
-| <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylSteadling.png" alt="Steadling icon" width="48" height="48" align="absmiddle"> | [Steadling](#steadling) |
-| <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylSuccuboid.png" alt="Succuboid icon" width="48" height="48" align="absmiddle"> | [Succuboid](#succuboid) |
+<table>
+  <tr>
+    <td align="center"><a href="#bossaps"><img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylBossaps.png" alt="" width="48" height="48"><br>Bossaps</a></td>
+    <td align="center"><a href="#chyrr"><img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylChyrr.png" alt="" width="48" height="48"><br>Chyrr</a></td>
+    <td align="center"><a href="#dvergr"><img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylDvergr.png" alt="" width="48" height="48"><br>Dvergr</a></td>
+    <td align="center"><a href="#nixie"><img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylNixie.png" alt="" width="48" height="48"><br>Nixie</a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="#titan"><img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylTitan.png" alt="" width="48" height="48"><br>Titan</a></td>
+    <td align="center"><a href="#trog"><img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylTrog.png" alt="" width="48" height="48"><br>Trog</a></td>
+    <td align="center"><a href="#warcat"><img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylWarcat.png" alt="" width="48" height="48"><br>Warcat</a></td>
+    <td align="center"><a href="#zeegee"><img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylZeegee.png" alt="" width="48" height="48"><br>Zeegee</a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="#omegabeaver"><img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylOmegabeaver.png" alt="" width="48" height="48"><br>Omegabeaver</a></td>
+    <td align="center"><a href="#scaleborn"><img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylScaleborn.png" alt="" width="48" height="48"><br>Scaleborn</a></td>
+    <td align="center"><a href="#steadling"><img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylSteadling.png" alt="" width="48" height="48"><br>Steadling</a></td>
+    <td align="center"><a href="#succuboid"><img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Xenotypes/XylSuccuboid.png" alt="" width="48" height="48"><br>Succuboid</a></td>
+  </tr>
+</table>
 
 ### Factions
 
