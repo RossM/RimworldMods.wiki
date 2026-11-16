@@ -71,6 +71,16 @@ The glitterworld that created bossaps had a strict vegan philosophy that it was 
 - **Skills:** poor cooking, strong plants.
 - **Appearance:** long-haired, standard body, fat body, hulk body.
 
+**Frequency in factions**
+
+| Faction | Frequency |
+| --- | --- |
+| Trog tribe | 2.5% |
+| Outlander union | 2.5% |
+| Pirates | 2.5% |
+| Waster pirates | 2.5% |
+| Refugees/beggars/pilgrims | 5% |
+
 ## Chyrr
 
 <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/XenotypeCards/Chyrr.png" alt="Chyrr card" width="630" height="360">
@@ -105,6 +115,16 @@ According to chyrr myth, a blind woman named Marah came across an injured strang
 - **Traits:** weak immunity, cold weakness, heat tolerant, mild UV sensitivity, delicate, dark vision.
 - **Skills:** poor mining, strong medical.
 - **Appearance:** standard body, thin body, beardless.
+
+**Frequency in factions**
+
+| Faction | Frequency |
+| --- | --- |
+| Trog tribe | 1% |
+| Outlander union | 1% |
+| Pirates | 2.5% |
+| Waster pirates | 1% |
+| Refugees/beggars/pilgrims | 2.5% |
 
 ## Dvergr
 
@@ -149,6 +169,17 @@ This particular union is unfriendly to outsiders, but can be persuaded to trade 
 - **Skills:** strong construction, strong mining, strong crafting, poor medical, poor social.
 - **Appearance:** short-haired, only bushy beards, light gray skin, slate gray skin, ink black skin.
 
+**Frequency in factions**
+
+| Faction | Frequency |
+| --- | --- |
+| Dvergr union | 47% |
+| Outlander union | 5% |
+| Pirates | 2.5% |
+| Waster pirates | 2.5% |
+| Trog tribe | 2.5% |
+| Refugees/beggars/pilgrims | 5% |
+
 ## Nixie
 
 <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/XenotypeCards/Nixie.png" alt="Nixie card" width="630" height="360">
@@ -191,6 +222,17 @@ This particular tribe pursues a gentle way of life. They are open to trade and a
 - **Skills:** poor mining, poor construction, strong social.
 - **Appearance:** no hair, snow-white hair, grayless hair, blue skin.
 
+**Frequency in factions**
+
+| Faction | Frequency |
+| --- | --- |
+| Nixie tribe | 100% |
+| Trog tribe | 2.5% |
+| Outlander union | 2.5% |
+| Pirates | 2.5% |
+| Waster pirates | 2.5% |
+| Refugees/beggars/pilgrims | 5% |
+
 ## Titan
 
 <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/XenotypeCards/Titan.png" alt="Titan card" width="630" height="360">
@@ -229,6 +271,18 @@ Today, titans can be found on more than just the deathworlds they were engineere
 - **Appearance:** beardless, hulk body.
 
 **Lithoid drugs:** [Softener](https://github.com/RossM/RimworldMods/blob/main/XylXenos/Data/Defs/Drugs/Drugs_Titan.xml) prevents petrification. Atlasite builds protective resistance with regular doses. Crystal improves performance and dulls pain, but is highly addictive.
+
+**Frequency in factions**
+
+| Faction | Frequency |
+| --- | --- |
+| Shattered empire | 2.5% |
+| Traders guild | 5% |
+| Dvergr union | 5% |
+| Outlander union | 2.5% |
+| Pirates | 2.5% |
+| Waster pirates | 2.5% |
+| Refugees/beggars/pilgrims | 2.5% |
 
 ## Trog
 
@@ -274,6 +328,15 @@ This particular tribe refuses peaceful relations with outsiders. You will not be
 - **Skills:** strong mining, strong animals, awful intellectual.
 - **Appearance:** no hair, human headbone, mini-horns, green skin.
 
+**Frequency in factions**
+
+| Faction | Frequency |
+| --- | --- |
+| Trog tribe | 48% |
+| Dvergr union | 2.5% |
+| Pirates | 2.5% |
+| Waster pirates | 5% |
+
 ## Warcat
 
 <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/XenotypeCards/Warcat.png" alt="Warcat card" width="630" height="360">
@@ -318,6 +381,15 @@ Real cats are unable to produce adequate amounts of certain essential nutrients 
 - **Skills:** great melee, poor plants, poor crafting.
 - **Appearance:** long-haired, beardless, cat ears, standard body, thin body.
 
+**Frequency in factions**
+
+| Faction | Frequency |
+| --- | --- |
+| Warcat tribe | 100% |
+| Trog tribe | 2.5% |
+| Pirates | 2.5% |
+| Waster pirates | 5% |
+
 ## Zeegee
 
 <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/XenotypeCards/Zeegee.png" alt="Zeegee card" width="630" height="360">
@@ -353,6 +425,15 @@ Even the most colossal spaceborn habitat can eventually break down due to centur
 - **Skills:** strong shooting, poor melee, poor animals, strong intellectual.
 - **Appearance:** short-haired, snow-white hair, gray hair, dark-black hair.
 
+**Frequency in factions**
+
+| Faction | Frequency |
+| --- | --- |
+| Traders guild | 10% |
+| Salvagers | 10% |
+| Outlander union | 0.5% |
+| Refugees/beggars/pilgrims | 1% |
+
 ## Omegabeaver
 
 <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/XenotypeCards/Omegabeaver.png" alt="Omegabeaver card" width="630" height="360">
@@ -375,6 +456,14 @@ On their home planet, omegabeavers build enormous reservoirs to store clean wate
 - **Traits:** psychically deaf, webbed phalanges, happy, slow wound healing, weak melee damage, kind instinct, fertile, furskin, slow study, nearsighted.
 - **Skills:** great construction, strong cooking, strong plants, poor animals, poor intellectual.
 - **Appearance:** no hair, beardless.
+
+**Frequency in factions**
+
+| Faction | Frequency |
+| --- | --- |
+| Dvergr union | 0.5% |
+| Outlander union | 0.5% |
+| Refugees/beggars/pilgrims | 1% |
 
 ## Scaleborn
 
@@ -424,6 +513,16 @@ Each scaleborn receives one additional gene package from the list below. Scalebo
 | <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Genes/Endo/XylSkin_DarkGreen.png" alt="Dark green skin" width="80" height="80"> | [Dark green skin](https://github.com/RossM/RimworldMods/blob/main/XylXenos/Data/Defs/GeneDefs/GeneDefs_SkinColors.xml) |
 | <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/Genes/Endo/XylSkin_DarkBlue.png" alt="Dark blue skin" width="80" height="80"> | [Dark blue skin](https://github.com/RossM/RimworldMods/blob/main/XylXenos/Data/Defs/GeneDefs/GeneDefs_SkinColors.xml) |
 
+**Frequency in factions**
+
+| Faction | Frequency |
+| --- | --- |
+| Trog tribe | 1% |
+| Outlander union | 0.5% |
+| Pirates | 1% |
+| Waster pirates | 1% |
+| Refugees/beggars/pilgrims | 1% |
+
 ## Steadling
 
 <img src="https://raw.githubusercontent.com/RossM/RimworldMods/main/XylXenos/Docs/Images/XenotypeCards/Steadling.png" alt="Steadling card" width="630" height="360">
@@ -453,6 +552,13 @@ Steadlings come from all walks of life, united by a desire to escape the path th
 - **Traits:** strong stomach, strong immunity, psychically dull, cold tolerant, heat tolerant, smokeleaf dependency.
 - **Skills:** strong plants, strong animals, awful artistic, awful intellectual.
 - **Appearance:** cat ears, floppy ears, pig ears.
+
+**Frequency in factions**
+
+| Faction | Frequency |
+| --- | --- |
+| Outlander union | 0.5% |
+| Refugees/beggars/pilgrims | 1% |
 
 ## Succuboid
 
@@ -493,6 +599,12 @@ The succuboid mode of reproduction resembles [gynogenesis](https://en.wikipedia.
 - **Traits:** psy-sensitive, naked speed, weak melee damage, very sleepy, delicate, high libido, very attractive.
 - **Skills:** strong social.
 - **Appearance:** long-haired, mini-horns, standard body, pink hair, purple hair, grayless hair.
+
+**Frequency in factions**
+
+| Faction | Frequency |
+| --- | --- |
+| Refugees/beggars/pilgrims | 1% |
 
 ## Currently unused genes
 
