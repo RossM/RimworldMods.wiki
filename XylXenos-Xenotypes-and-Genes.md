@@ -174,10 +174,10 @@ This particular union is unfriendly to outsiders, but can be persuaded to trade 
 | Faction | Frequency |
 | --- | --- |
 | Dvergr union | 47% |
+| Trog tribe | 2.5% |
 | Outlander union | 5% |
 | Pirates | 2.5% |
 | Waster pirates | 2.5% |
-| Trog tribe | 2.5% |
 | Refugees/beggars/pilgrims | 5% |
 
 ## Nixie
