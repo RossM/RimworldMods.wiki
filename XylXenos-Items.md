@@ -2,14 +2,14 @@
 
 ## Nixie trade goods
 
-### Coral<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/Coral.png" alt="" width="40" height="40">
+### Coral<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/Coral.png" alt="" width="40" height="40" align="absmiddle">
 
 The skeletal remains of a sea organism. It is renowned for its beauty and rarity.
 <br><sub>**Beauty factor** &times;200% &middot; **Beauty offset** +5 &middot; **Work to make** &times;140% &middot; **Work to build** &times;500%</sub>
 
 Nixie traders sell coral.
 
-### Sea silk<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/SeaSilk_c.png" alt="" width="40" height="40">
+### Sea silk<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/SeaSilk_c.png" alt="" width="40" height="40" align="absmiddle">
 
 Cloth produced by spinning the fine threads that certain bivalves use to attach themselves to rocks. It is remarkably strong, with a distinctive golden sheen.
 <br><sub>**Hit points** &times;130% &middot; **Sharp armor** 180% &middot; **Blunt armor** 42% &middot; **Cold insulation** 26&deg;C &middot; **Heat insulation** 18&deg;C</sub>
@@ -18,7 +18,7 @@ Nixie bulk goods traders sell sea silk.
 
 ## Lithoid drugs
 
-### Softener<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/Softener_b.png" alt="" width="40" height="40">
+### Softener<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/Softener_b.png" alt="" width="40" height="40" align="absmiddle">
 
 A drug for preventing petrification before it takes hold. Must be taken every five days to remain effective.
 
@@ -27,7 +27,7 @@ This drug only prevents petrification from developing. It has no effect on an ex
 
 Make it at a drug lab after researching **Lithoid drugs**. Each dose takes 4 neutroamine.
 
-### Atlasite<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/Atlasite_b.png" alt="" width="40" height="40">
+### Atlasite<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/Atlasite_b.png" alt="" width="40" height="40" align="absmiddle">
 
 A concoction of atlas mechanites specifically designed for lithoids. A dose every three days will provide slight improvements in mood and performance. As long as the user continues taking atlasite regularly, the mechanites will gradually saturate their system, remaking it to be resistant to damage and hostile environments. However, even a single missed dose will disrupt the mechanites and rapidly reset the saturation process.
 <br><sub>**High duration per dose** 3.3 days &middot; **Mood** +6 &middot; **Moving** +10% &middot; *Manipulation** +10% &middot; **Sleep fall rate** &times;80%</sub>
@@ -44,7 +44,7 @@ A concoction of atlas mechanites specifically designed for lithoids. A dose ever
 
 With Odyssey, the burn damage modifier also applies to vacuum burns.
 
-### Crystal<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/Crystal_b.png" alt="" width="40" height="40">
+### Crystal<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/Crystal_b.png" alt="" width="40" height="40" align="absmiddle">
 
 A lithoid-specific drug that causes euphoria, heightens performance, and deadens pain. It's highly addictive.
 <br><sub>**High duration per dose** 0.5 days &middot; **Mood** +35 &middot; **Consciousness** +20% &middot; **Pain** &times;50%</sub>
