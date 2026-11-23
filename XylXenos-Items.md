@@ -4,39 +4,33 @@
 
 ### Coral<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/Coral.png" alt="" width="40" height="40">
 
-> The skeletal remains of a sea organism. It is renowned for its beauty and rarity.
+The skeletal remains of a sea organism. It is renowned for its beauty and rarity.
+<br><sub>**Beauty factor** &times;200% &middot; **Beauty offset** +5 &middot; **Work to make** &times;140% &middot; **Work to build** &times;500%</sub>
 
-Nixie traders sell coral. It adds beauty to sculptures and buildings at the cost of extra work.
-
-<sub>**Beauty factor** &times;200% &middot; **Beauty offset** +5 &middot; **Work to make** &times;140% &middot; **Work to build** &times;500%</sub>
+Nixie traders sell coral.
 
 ### Sea silk<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/SeaSilk_c.png" alt="" width="40" height="40">
 
-> Cloth produced by spinning the fine threads that certain bivalves use to attach themselves to rocks. It is remarkably strong, with a distinctive golden sheen.
+Cloth produced by spinning the fine threads that certain bivalves use to attach themselves to rocks. It is remarkably strong, with a distinctive golden sheen.
+<br><sub>**Hit points** &times;130% &middot; **Sharp armor** 180% &middot; **Blunt armor** 42% &middot; **Cold insulation** 26&deg;C &middot; **Heat insulation** 18&deg;C</sub>
 
-Nixie bulk goods traders sell sea silk. It makes durable clothing with good insulation and protection against sharp damage.
-
-<sub>**Hit points** &times;130% &middot; **Sharp armor (material factor)** 180% &middot; **Blunt armor (material factor)** 42% &middot; **Cold insulation (material factor)** 26&deg;C &middot; **Heat insulation (material factor)** 18&deg;C</sub>
+Nixie bulk goods traders sell sea silk.
 
 ## Lithoid drugs
 
 ### Softener<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/Softener_b.png" alt="" width="40" height="40">
 
-> A drug for preventing petrification before it takes hold. Must be taken every five days to remain effective.
->
-> This drug only prevents petrification from developing. It has no effect on an existing disease.
+A drug for preventing petrification before it takes hold. Must be taken every five days to remain effective.
 
-Softener is for pawns with both the Lithoid and Petrification genes, such as titans.
-
-<sub>**Protection per dose** about 5.6 days</sub>
+This drug only prevents petrification from developing. It has no effect on an existing disease.
+<br><sub>**High duration per dose** 5.6 days</sub>
 
 Make it at a drug lab after researching **Lithoid drugs**. Each dose takes 4 neutroamine.
 
 ### Atlasite<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/Atlasite_b.png" alt="" width="40" height="40">
 
-> A concoction of atlas mechanites specifically designed for lithoids. A dose every three days will provide slight improvements in mood and performance. As long as the user continues taking atlasite regularly, the mechanites will gradually saturate their system, remaking it to be resistant to damage and hostile environments. However, even a single missed dose will disrupt the mechanites and rapidly reset the saturation process.
-
-<sub>**Duration per dose** about 3 days and 8 hours &middot; **Mood** +6 &middot; **Moving and manipulation** +10 percentage points each &middot; **Sleep fall rate** &times;80%</sub>
+A concoction of atlas mechanites specifically designed for lithoids. A dose every three days will provide slight improvements in mood and performance. As long as the user continues taking atlasite regularly, the mechanites will gradually saturate their system, remaking it to be resistant to damage and hostile environments. However, even a single missed dose will disrupt the mechanites and rapidly reset the saturation process.
+<br><sub>**High duration per dose** 3.3 days &middot; **Mood** +6 &middot; **Moving** +10% &middot; *Manipulation** +10% &middot; **Sleep fall rate** &times;80%</sub>
 
 **Atlasite saturation** rises by 3.3 percentage points per day while the drug is active. Protection starts at 20% saturation and reaches its highest tier after about 30 days of continuous dosing. Once the drug wears off, saturation falls by 50 percentage points per day. Even a fully saturated pawn loses all buildup after 2 days without an active dose.
 
@@ -50,15 +44,12 @@ Make it at a drug lab after researching **Lithoid drugs**. Each dose takes 4 neu
 
 With Odyssey, the burn damage modifier also applies to vacuum burns.
 
-Look for atlasite from exotic goods traders or as a quest reward. The titan refugee in **A Titanic Problem** brings a supply.
-
 ### Crystal<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/Crystal_b.png" alt="" width="40" height="40">
 
-> A lithoid-specific drug that causes euphoria, heightens performance, and deadens pain. It's highly addictive.
+A lithoid-specific drug that causes euphoria, heightens performance, and deadens pain. It's highly addictive.
+<br><sub>**High duration per dose** 0.5 days &middot; **Mood** +35 &middot; **Consciousness** +20% &middot; **Pain** &times;50%</sub>
 
 Heavy use can cause lasting brain damage.
-
-<sub>**Duration without tolerance** about 12 hours &middot; **Mood** +35 &middot; **Consciousness** +20 percentage points &middot; **Pain** &times;50%</sub>
 
 Make it at a drug lab after researching **Lithoid drugs**. Each dose takes 2 chemfuel, 1 neutroamine, and 1 stone block.
 
