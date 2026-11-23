@@ -3,4 +3,5 @@ Twelve xenotypes for RimWorld, from fungus-fed underground builders to vat-grown
 **Requires RimWorld 1.7 and Biotech.** Some features require Royalty, Ideology, and Odyssey.
 
 - [Xenotypes and genes](https://github.com/RossM/RimworldMods/wiki/XylXenos-Xenotypes-and-Genes)
+- [Items](https://github.com/RossM/RimworldMods/wiki/XylXenos-Items)
 - [Compatibility](https://github.com/RossM/RimworldMods/wiki/XylXenos-Compatibility)

@@ -270,7 +270,7 @@ Today, titans can be found on more than just the deathworlds they were engineere
 - **Skills:** poor social, poor intellectual.
 - **Appearance:** beardless, hulk body.
 
-**Lithoid drugs:** [Softener](https://github.com/RossM/RimworldMods/blob/main/XylXenos/Data/Defs/Drugs/Drugs_Titan.xml) prevents petrification. Atlasite builds protective resistance with regular doses. Crystal improves performance and dulls pain, but is highly addictive.
+**Lithoid drugs:** [Softener](https://github.com/RossM/RimworldMods/wiki/XylXenos-Items#softener) prevents petrification. [Atlasite](https://github.com/RossM/RimworldMods/wiki/XylXenos-Items#atlasite) builds protective resistance with regular doses. [Crystal](https://github.com/RossM/RimworldMods/wiki/XylXenos-Items#crystal) improves performance and dulls pain, but is highly addictive.
 
 **Frequency in factions**
 
