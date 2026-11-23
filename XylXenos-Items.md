@@ -23,6 +23,8 @@ A drug for preventing petrification before it takes hold. Must be taken every fi
 This drug only prevents petrification from developing. It has no effect on an existing disease.
 <br><sub>**High duration per dose** 5.6 days &middot; **Research to make** Lithoid drugs &middot; **Ingredients** 4 neutroamine</sub>
 
+[More about titans and petrification](https://github.com/RossM/RimworldMods/wiki/XylXenos-Xenotypes-and-Genes#titan)
+
 ### Atlasite<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/Atlasite_b.png" alt="" width="40" height="40" align="absmiddle">
 
 A concoction of atlas mechanites specifically designed for lithoids. A dose every three days will provide slight improvements in mood and performance. As long as the user continues taking atlasite regularly, the mechanites will gradually saturate their system, remaking it to be resistant to damage and hostile environments. However, even a single missed dose will disrupt the mechanites and rapidly reset the saturation process.
@@ -44,5 +46,3 @@ A lithoid-specific drug that causes euphoria, heightens performance, and deadens
 <br><sub>**High duration per dose** 0.5 days &middot; **Mood** +35 &middot; **Consciousness** +20% &middot; **Pain** &times;50% &middot; **Research to make** Lithoid drugs &middot; **Ingredients** 2 chemfuel, 1 neutroamine, 1 stone blocks</sub>
 
 Heavy use can cause lasting brain damage.
-
-[More about titans and petrification](https://github.com/RossM/RimworldMods/wiki/XylXenos-Xenotypes-and-Genes#titan)
