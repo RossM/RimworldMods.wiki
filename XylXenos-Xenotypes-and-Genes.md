@@ -196,6 +196,8 @@ They use simple tools and weapons, relying on trade for machinery and manufactur
 
 This particular tribe pursues a gentle way of life. They are open to trade and alliances, even with dryskins.
 
+Nixie traders sell [coral](https://github.com/RossM/RimworldMods/wiki/XylXenos-Items#coral) and [sea silk](https://github.com/RossM/RimworldMods/wiki/XylXenos-Items#sea-silk).
+
 ### Trivia
 
 "Nixie" comes from the name of mythical water spirits from Germanic folklore that used their beauty and music to lure unsuspecting people into the water.
