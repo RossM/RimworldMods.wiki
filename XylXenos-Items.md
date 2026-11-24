@@ -16,14 +16,14 @@ Cloth produced by spinning the fine threads that certain bivalves use to attach 
 
 ## Lithoid drugs
 
+These drugs are only usable by characters with the [lithoid](https://github.com/RossM/RimworldMods/wiki/XylXenos-Xenotypes-and-Genes#titan) gene, such as titans.
+
 ### Softener<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/Softener_b.png" alt="" width="40" height="40" align="absmiddle">
 
 A drug for preventing petrification before it takes hold. Must be taken every five days to remain effective.
 
 This drug only prevents petrification from developing. It has no effect on an existing disease.
 <br><sub>**High duration per dose** 5.6 days &middot; **Research to make** Lithoid drugs &middot; **Ingredients** 4 neutroamine</sub>
-
-[More about titans and petrification](https://github.com/RossM/RimworldMods/wiki/XylXenos-Xenotypes-and-Genes#titan)
 
 ### Atlasite<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/Atlasite_b.png" alt="" width="40" height="40" align="absmiddle">
 
