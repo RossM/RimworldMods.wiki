@@ -32,7 +32,7 @@ A concoction of atlas mechanites specifically designed for lithoids. A dose ever
 
 **Atlasite saturation** rises by 3.3 percentage points per day while the drug is active. Protection begins when saturation hits 20% and reaches its highest tier after 30 days of continuous dosing. Once the drug wears off, saturation falls by 50 percentage points per day. Even a fully saturated pawn loses all buildup after 2 days without an active dose.
 
-| Saturation | Comfortable temperature range | Incoming damage | Burn and vacuum burn damage modifier | Vacuum resistance |
+| Saturation | Comfortable temperature range | Incoming damage modifier | Burn and vacuum burn damage modifier | Vacuum resistance |
 | --- | --- | --- | --- | --- |
 | 20% | &plusmn;5&deg;C | &times;100% | &times;80% | +10% |
 | 40% | &plusmn;10&deg;C | &times;100% | &times;60% | +20% |
