@@ -2,7 +2,7 @@
 
 ## Nixie trade goods
 
-These items are only available from nixie traders.
+These items are only available from nixie traders or as rare catches when fishing.
 
 ### Coral<img src="https://raw.githubusercontent.com/wiki/RossM/RimworldMods/Docs/Images/Items/Coral.png" alt="" width="40" height="40" align="absmiddle">
 
