@@ -15,6 +15,10 @@ These are the mods in my regular playtesting mod list:
 * SimpleCameraSetting
 * Who shot my leg off?
 
+### Incompatible
+
+* Better Caravans
+
 ## Not tested or only superficially tested
 
 ### Compatible
